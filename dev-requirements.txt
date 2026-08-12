@@ -1,0 +1,7 @@
+# Dev/QA tooling — install alongside requirements.txt to run tests and lint locally:
+#   pip install -r requirements.txt -r dev-requirements.txt
+pytest==8.3.3
+httpx==0.27.2       # required by fastapi.testclient.TestClient
+black==24.10.0
+flake8==7.1.1
+isort==5.13.2

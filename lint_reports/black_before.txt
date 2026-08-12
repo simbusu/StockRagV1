@@ -1,0 +1,35 @@
+Skipping .ipynb files as Jupyter dependencies are not installed.
+You can fix this by running ``pip install "black[jupyter]"``
+would reformat /home/claude/stockrag/StockRag-main/app/evaluation/data_quality.py
+would reformat /home/claude/stockrag/StockRag-main/app/evaluation/model_quality.py
+would reformat /home/claude/stockrag/StockRag-main/app/main.py
+would reformat /home/claude/stockrag/StockRag-main/app/metrics.py
+would reformat /home/claude/stockrag/StockRag-main/app/models/schemas.py
+would reformat /home/claude/stockrag/StockRag-main/app/rag/embeddings.py
+would reformat /home/claude/stockrag/StockRag-main/app/rag/generate.py
+would reformat /home/claude/stockrag/StockRag-main/app/rag/ingest.py
+would reformat /home/claude/stockrag/StockRag-main/app/rag/ingest_all.py
+would reformat /home/claude/stockrag/StockRag-main/app/rag/pipeline.py
+would reformat /home/claude/stockrag/StockRag-main/app/rag/seed_demo_data.py
+would reformat /home/claude/stockrag/StockRag-main/app/rag/store.py
+would reformat /home/claude/stockrag/StockRag-main/app/routers/admin.py
+would reformat /home/claude/stockrag/StockRag-main/app/routers/chat.py
+would reformat /home/claude/stockrag/StockRag-main/app/routers/ner.py
+would reformat /home/claude/stockrag/StockRag-main/app/routers/ocr.py
+would reformat /home/claude/stockrag/StockRag-main/app/routers/pattern.py
+would reformat /home/claude/stockrag/StockRag-main/app/routers/sentiment.py
+would reformat /home/claude/stockrag/StockRag-main/app/routers/summarize.py
+would reformat /home/claude/stockrag/StockRag-main/candlestick_cv/build_notebook.py
+would reformat /home/claude/stockrag/StockRag-main/candlestick_cv/generate_training_dataset.py
+would reformat /home/claude/stockrag/StockRag-main/candlestick_cv/labeling/swing_structure.py
+would reformat /home/claude/stockrag/StockRag-main/candlestick_cv/rendering/chart_renderer.py
+would reformat /home/claude/stockrag/StockRag-main/tests/integration/test_api_pattern.py
+would reformat /home/claude/stockrag/StockRag-main/tests/integration/test_api_sentiment.py
+would reformat /home/claude/stockrag/StockRag-main/tests/test_data_quality.py
+would reformat /home/claude/stockrag/StockRag-main/tests/test_model_quality.py
+would reformat /home/claude/stockrag/StockRag-main/tests/unit/test_embeddings_training.py
+would reformat /home/claude/stockrag/StockRag-main/tests/unit/test_sentiment_lexicon.py
+would reformat /home/claude/stockrag/StockRag-main/tests/unit/test_swing_structure.py
+
+Oh no! 💥 💔 💥
+30 files would be reformatted, 9 files would be left unchanged.

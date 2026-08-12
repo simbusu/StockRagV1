@@ -1,0 +1,19 @@
+app/main.py:71:111: E501 line too long (141 > 110 characters)
+app/rag/generate.py:99:111: E501 line too long (111 > 110 characters)
+app/rag/generate.py:132:111: E501 line too long (120 > 110 characters)
+app/rag/generate.py:204:111: E501 line too long (121 > 110 characters)
+app/rag/ingest.py:28:1: F401 'time' imported but unused
+app/rag/ingest.py:111:111: E501 line too long (114 > 110 characters)
+app/rag/ingest_all.py:114:111: E501 line too long (120 > 110 characters)
+app/rag/ingest_all.py:115:111: E501 line too long (111 > 110 characters)
+app/rag/ingest_all.py:116:111: E501 line too long (143 > 110 characters)
+app/routers/summarize.py:117:111: E501 line too long (121 > 110 characters)
+candlestick_cv/build_notebook.py:9:1: E302 expected 2 blank lines, found 1
+candlestick_cv/build_notebook.py:12:1: E302 expected 2 blank lines, found 1
+candlestick_cv/build_notebook.py:13:111: E501 line too long (129 > 110 characters)
+candlestick_cv/build_notebook.py:15:1: E305 expected 2 blank lines after class or function definition, found 1
+candlestick_cv/build_notebook.py:50:111: E501 line too long (123 > 110 characters)
+candlestick_cv/generate_training_dataset.py:64:111: E501 line too long (121 > 110 characters)
+candlestick_cv/rendering/chart_renderer.py:17:1: E402 module level import not at top of file
+candlestick_cv/rendering/chart_renderer.py:18:1: E402 module level import not at top of file
+candlestick_cv/rendering/chart_renderer.py:19:1: E402 module level import not at top of file

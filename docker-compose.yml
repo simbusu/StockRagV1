@@ -1,0 +1,26 @@
+version: "3.9"
+
+# Standalone compose file for this assignment's demo.
+#
+# FUTURE INTEGRATION: to fold this into the Assignment-1
+# stock-recommender stack, copy the `stock-nlp-api` service block below
+# into that project's docker-compose.yml, point it at the same
+# `postgres_app` network/service, and drop this file.
+services:
+  stock-nlp-api:
+    build: .
+    container_name: stock_nlp_api
+    ports:
+      - "8010:8010"
+    restart: unless-stopped
+    environment:
+      # These match Assignment-1's config.py DB_CONFIG defaults exactly —
+      # uncomment once this service is merged into that docker-compose.yml
+      # and can reach the same postgres_app container on the shared network.
+      POSTGRES_HOST: postgres_app
+      POSTGRES_PORT: "5432"
+      POSTGRES_DB: stockdb
+      POSTGRES_USER: stockuser
+      POSTGRES_PASSWORD: stockpass
+    # depends_on:
+    #   - postgres_app   # uncomment once merged into Assignment 1's compose file

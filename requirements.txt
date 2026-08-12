@@ -1,0 +1,23 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+python-multipart==0.0.9
+pillow==10.4.0
+chromadb==0.5.5
+scikit-learn==1.5.2
+requests==2.32.3
+pandas==2.2.3
+numpy==1.26.4
+
+# Needed only where network access allows real ingestion/generation,
+# or once a fine-tuned model is dropped in via FINBERT_MODEL_PATH /
+# PATTERN_MODEL_PATH (not required for the fallback-only demo mode):
+sentence-transformers==3.1.1
+yfinance>=0.2.55
+curl_cffi>=0.7.0
+transformers==4.44.2
+torch==2.4.1
+# pdfplumber==0.11.4   # annual-report PDF extraction (see RAG notebook)
+
+# Needed only to regenerate the candlestick_cv training dataset:
+mplfinance==0.12.10b0

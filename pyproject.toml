@@ -1,0 +1,16 @@
+[tool.black]
+line-length = 110
+target-version = ["py311"]
+extend-exclude = '''
+/(
+  \.venv
+  | venv
+  | candlestick_cv/.*\.ipynb
+  | sentiment_finetune/.*\.ipynb
+)/
+'''
+
+[tool.isort]
+profile = "black"
+line_length = 110
+skip = ["venv", ".venv"]

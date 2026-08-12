@@ -1,0 +1,59 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.6.0 -- /home/claude/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/claude/stockrag/StockRag-main
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.14.2
+collecting ... collected 42 items
+
+tests/integration/test_api_ops.py::test_health_endpoint_reports_ok PASSED [  2%]
+tests/integration/test_api_ops.py::test_metrics_endpoint_reflects_prior_traffic PASSED [  4%]
+tests/integration/test_api_pattern.py::test_pattern_classify_returns_a_known_label PASSED [  7%]
+tests/integration/test_api_pattern.py::test_pattern_classify_confidence_is_within_valid_range PASSED [  9%]
+tests/integration/test_api_pattern.py::test_pattern_classify_all_scores_cover_the_full_label_set PASSED [ 11%]
+tests/integration/test_api_pattern.py::test_pattern_classify_rejects_non_image_payload PASSED [ 14%]
+tests/integration/test_api_pattern.py::test_pattern_classify_is_deterministic_for_the_stub_backend PASSED [ 16%]
+tests/integration/test_api_sentiment.py::test_sentiment_returns_one_result_per_input_text PASSED [ 19%]
+tests/integration/test_api_sentiment.py::test_sentiment_confidence_is_within_valid_probability_range PASSED [ 21%]
+tests/integration/test_api_sentiment.py::test_sentiment_response_includes_model_version_and_latency PASSED [ 23%]
+tests/integration/test_api_sentiment.py::test_sentiment_is_invariant_to_input_order PASSED [ 26%]
+tests/integration/test_api_sentiment.py::test_sentiment_rejects_empty_texts_list PASSED [ 28%]
+tests/integration/test_api_sentiment.py::test_sentiment_rejects_missing_required_field PASSED [ 30%]
+tests/test_data_quality.py::test_schema_validation_rate_is_perfect_for_clean_docs PASSED [ 33%]
+tests/test_data_quality.py::test_schema_validation_rate_flags_structurally_invalid_docs PASSED [ 35%]
+tests/test_data_quality.py::test_missing_value_rate_is_zero_for_clean_docs PASSED [ 38%]
+tests/test_data_quality.py::test_missing_value_rate_flags_short_or_empty_text PASSED [ 40%]
+tests/test_data_quality.py::test_evaluate_data_quality_end_to_end_report PASSED [ 42%]
+tests/test_data_quality.py::test_empty_document_list_does_not_crash PASSED [ 45%]
+tests/test_data_quality.py::test_vocabulary_overlap_is_high_for_similar_topics PASSED [ 47%]
+tests/test_data_quality.py::test_vocabulary_overlap_is_low_for_unrelated_topics_drift_signal PASSED [ 50%]
+tests/test_model_quality.py::test_model_quality_report_has_expected_fields PASSED [ 52%]
+tests/test_model_quality.py::test_lexicon_baseline_beats_random_guessing PASSED [ 54%]
+tests/test_model_quality.py::test_model_quality_raises_on_empty_labeled_set PASSED [ 57%]
+tests/unit/test_embeddings_training.py::test_fit_corpus_then_encode_returns_consistent_dimensionality PASSED [ 59%]
+tests/unit/test_embeddings_training.py::test_overfits_small_batch_distinct_docs_are_separable PASSED [ 61%]
+tests/unit/test_embeddings_training.py::test_duplicate_document_encodes_identically_within_a_fit PASSED [ 64%]
+tests/unit/test_embeddings_training.py::test_save_and_load_round_trips_the_fitted_vectorizer PASSED [ 66%]
+tests/unit/test_embeddings_training.py::test_load_returns_false_when_no_file_exists PASSED [ 69%]
+tests/unit/test_sentiment_lexicon.py::test_positive_words_yield_positive_label PASSED [ 71%]
+tests/unit/test_sentiment_lexicon.py::test_negative_words_yield_negative_label PASSED [ 73%]
+tests/unit/test_sentiment_lexicon.py::test_no_signal_words_yield_neutral PASSED [ 76%]
+tests/unit/test_sentiment_lexicon.py::test_balanced_positive_and_negative_yields_neutral PASSED [ 78%]
+tests/unit/test_sentiment_lexicon.py::test_confidence_is_always_bounded PASSED [ 80%]
+tests/unit/test_sentiment_lexicon.py::test_case_insensitivity PASSED     [ 83%]
+tests/unit/test_sentiment_lexicon.py::test_empty_string_is_neutral PASSED [ 85%]
+tests/unit/test_swing_structure.py::test_find_fractal_swings_alternates_high_and_low PASSED [ 88%]
+tests/unit/test_swing_structure.py::test_find_fractal_swings_detects_at_least_one_high_and_low PASSED [ 90%]
+tests/unit/test_swing_structure.py::test_classify_swing_labels_uses_known_taxonomy PASSED [ 92%]
+tests/unit/test_swing_structure.py::test_detect_bos_choch_only_uses_known_event_taxonomy PASSED [ 95%]
+tests/unit/test_swing_structure.py::test_detect_bos_choch_flags_the_reversal PASSED [ 97%]
+tests/unit/test_swing_structure.py::test_empty_dataframe_does_not_crash PASSED [100%]
+
+=============================== warnings summary ===============================
+../../venv/lib/python3.12/site-packages/fastapi/testclient.py:1
+  /home/claude/venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 42 passed, 1 warning in 0.27s =========================

@@ -1,0 +1,49 @@
+# Virtual environments — never commit these, they're environment-specific
+venv-api/
+venv-demo/
+venv/
+*.venv/
+
+# Python bytecode/cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Fine-tuned model weights — these are 300-450MB each, far over GitHub's
+# 100MB hard file-size limit; a push including these will be rejected.
+# Download them from Google Drive per the Colab notebooks instead, or
+# host them separately (HF Hub, GCS bucket, Drive link) and reference the
+# location in the README.
+sentiment_finetune/model/
+candlestick_cv/model/
+
+# Generated training data (candlestick chart images, labels.csv) — large,
+# regenerable via candlestick_cv/generate_training_dataset.py or the
+# notebook itself; not meant to be version-controlled.
+candlestick_cv/output/
+
+# ChromaDB persistent store — regenerated via app.rag.seed_demo_data or
+# app.rag.ingest_all, not meant to be version-controlled (also usually
+# lives outside the repo at /tmp/stock_rag_chroma_db by default, but
+# excluding defensively in case CHROMA_DB_DIR ever points inside the repo)
+stock_rag_chroma_db/
+*.sqlite3
+
+# Logs
+*.log
+rag_refresh.log
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Environment variables / secrets — never commit these
+.env
+.env.local

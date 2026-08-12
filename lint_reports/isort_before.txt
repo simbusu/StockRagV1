@@ -1,0 +1,50 @@
+ERROR: /home/claude/stockrag/StockRag-main/app/main.py Imports are incorrectly sorted and/or formatted.
+--- /home/claude/stockrag/StockRag-main/app/main.py:before	2026-08-05 06:07:25
++++ /home/claude/stockrag/StockRag-main/app/main.py:after	2026-08-06 09:28:05.476387
+@@ -21,7 +21,7 @@
+ 
+ from app.metrics import snapshot
+ from app.models.schemas import MetricsResponse
+-from app.routers import chat, sentiment, summarize, ner, pattern, ocr, admin
++from app.routers import admin, chat, ner, ocr, pattern, sentiment, summarize
+ 
+ _START_TIME = time.time()
+ 
+ERROR: /home/claude/stockrag/StockRag-main/app/rag/embeddings.py Imports are incorrectly sorted and/or formatted.
+--- /home/claude/stockrag/StockRag-main/app/rag/embeddings.py:before	2026-08-05 06:07:25
++++ /home/claude/stockrag/StockRag-main/app/rag/embeddings.py:after	2026-08-06 09:28:05.484421
+@@ -80,8 +80,8 @@
+             pickle.dump(self._fitted_vectorizer, f)
+ 
+     def load(self, path: str) -> bool:
++        import os
+         import pickle
+-        import os
+ 
+         if not os.path.exists(path):
+             return False
+ERROR: /home/claude/stockrag/StockRag-main/app/models/schemas.py Imports are incorrectly sorted and/or formatted.
+--- /home/claude/stockrag/StockRag-main/app/models/schemas.py:before	2026-08-06 09:27:46.904572
++++ /home/claude/stockrag/StockRag-main/app/models/schemas.py:after	2026-08-06 09:28:05.507635
+@@ -7,6 +7,7 @@
+ from __future__ import annotations
+ 
+ from typing import List, Optional
++
+ from pydantic import BaseModel, ConfigDict, Field
+ 
+ 
+ERROR: /home/claude/stockrag/StockRag-main/candlestick_cv/generate_training_dataset.py Imports are incorrectly sorted and/or formatted.
+--- /home/claude/stockrag/StockRag-main/candlestick_cv/generate_training_dataset.py:before	2026-08-05 06:07:25
++++ /home/claude/stockrag/StockRag-main/candlestick_cv/generate_training_dataset.py:after	2026-08-06 09:28:05.514078
+@@ -24,8 +24,8 @@
+ 
+ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "labeling"))
+ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "rendering"))
++from chart_renderer import WINDOW_SIZE, save_window_png  # noqa: E402
+ from swing_structure import label_dataframe  # noqa: E402
+-from chart_renderer import save_window_png, WINDOW_SIZE  # noqa: E402
+ 
+ OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "output")
+ IMAGES_DIR = os.path.join(OUTPUT_DIR, "images")
+ERROR: /home/claude/stockrag/StockRag-main/candlestick_cv/rendering/chart_renderer.py Imports are incorrectly sorted and/or formatted.

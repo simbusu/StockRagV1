@@ -1,0 +1,8 @@
+[flake8]
+max-line-length = 110
+extend-ignore = E203, W503
+exclude = .venv,venv,__pycache__,*.ipynb_checkpoints,demo_ui/dev_screenshots
+per-file-ignores =
+    tests/*: E501
+    candlestick_cv/build_notebook.py: E501
+    candlestick_cv/rendering/chart_renderer.py: E402

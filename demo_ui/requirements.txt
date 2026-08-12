@@ -1,0 +1,13 @@
+streamlit==1.59.2
+requests==2.32.3
+pillow==10.4.0
+
+# IMPORTANT: install this in a SEPARATE virtual environment from the
+# FastAPI service's requirements.txt. Streamlit pulls in a starlette
+# version that conflicts with the one FastAPI/chromadb in this project
+# need (confirmed while building this: `pip install streamlit` in the
+# same env broke `import fastapi` with an ImportError from
+# starlette.middleware.gzip). Two venvs, one demo:
+#
+#   python -m venv venv-api    && venv-api/bin/pip install -r requirements.txt
+#   python -m venv venv-demo   && venv-demo/bin/pip install -r demo_ui/requirements.txt
